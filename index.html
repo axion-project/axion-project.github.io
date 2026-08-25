@@ -6,7 +6,7 @@
 
 <!-- ===== SEO: primary tags ===== -->
 <title>Fractional CTO in Albuquerque & Remote | Aedin Insight, LLC</title>
-<meta name="description" content="Aedin Insight embeds senior fractional CTO leadership into growing companies. Architecture, hiring, technical due diligence, and roadmap decisions handled by someone who's shipped before. Albuquerque-based, remote-friendly.">
+<meta name="description" content="Fractional CTO leadership for growing companies that need architecture judgment, technical due diligence, hiring discipline, and roadmap clarity. Albuquerque-based, remote-friendly.">
 <link rel="canonical" href="https://aedininsight.com/">
 <meta name="robots" content="index, follow">
 
@@ -18,12 +18,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aedin Insight, LLC">
 <meta property="og:title" content="Fractional CTO in Albuquerque & Remote | Aedin Insight, LLC">
-<meta property="og:description" content="Part-time cost, full-time judgment. Architecture, hiring, and roadmap decisions handled by a fractional CTO who's shipped before.">
+<meta property="og:description" content="Fractional CTO leadership for companies that need architecture judgment, technical due diligence, hiring discipline, and roadmap clarity.">
 <meta property="og:url" content="https://aedininsight.com/">
 <meta property="og:image" content="https://aedininsight.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Fractional CTO in Albuquerque & Remote | Aedin Insight, LLC">
-<meta name="twitter:description" content="Part-time cost, full-time judgment. Architecture, hiring, and roadmap decisions handled by a fractional CTO who's shipped before.">
+<meta name="twitter:description" content="Fractional CTO leadership for companies that need architecture judgment, technical due diligence, hiring discipline, and roadmap clarity.">
 <meta name="twitter:image" content="https://aedininsight.com/og-image.png">
 
 <!-- ===== SEO: structured data ===== -->
@@ -42,17 +42,23 @@
   },
   "areaServed": "US",
   "priceRange": "$$$",
-  "founder": {
+  "employee": {
     "@type": "Person",
     "name": "Michael Morales",
-    "jobTitle": "Fractional CTO",
-    "alumniOf": "Boston University",
+    "jobTitle": "Principal",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Boston University"
+    },
     "worksFor": {
       "@type": "Organization",
       "name": "Aedin Insight, LLC"
     }
   },
-  "sameAs": []
+  "sameAs": [
+    "https://aedininsight.info/",
+    "https://github.com/axion-project"
+  ]
 }
 </script>
 
@@ -563,15 +569,24 @@ img { max-width: 100%; display: block; }
   max-width: 50ch;
 }
 
-.about-note {
-  color: var(--accent-amber);
-  font-size: 0.82rem;
-  border-left: 2px solid rgba(255, 180, 84, 0.4);
-  padding-left: 0.75rem;
-  margin: 1.25rem 0 1.75rem;
+.about-text .btn { margin-top: 0.5rem; }
+
+.proof-link {
+  margin-top: 1.25rem;
 }
 
-.about-text .btn { margin-top: 0.5rem; }
+.proof-link a {
+  color: var(--text-muted);
+  border-bottom: 1px solid rgba(138, 151, 168, 0.35);
+  padding-bottom: 0.08rem;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.proof-link a:hover,
+.proof-link a:focus-visible {
+  color: var(--accent);
+  border-color: var(--accent);
+}
 
 .about-card {
   background: var(--bg-panel);
@@ -750,13 +765,13 @@ img { max-width: 100%; display: block; }
       <span class="logo-text">Aedin Insight</span>
     </a>
     <nav class="nav-links">
+      <a href="#who">Who it's for</a>
       <a href="#services">Services</a>
-      <a href="architect.html">AaaS</a>
       <a href="#approach">Approach</a>
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-primary nav-cta" href="https://calendly.com/aedificationis/meeting-with-michael-morales" target="_blank" rel="noopener">Book a call</a>
+    <a class="btn btn-primary nav-cta" href="https://calendly.com/aedificationis/meeting-with-michael-morales" target="_blank" rel="noopener noreferrer">Book a call</a>
   </div>
 </header>
 
@@ -780,16 +795,13 @@ img { max-width: 100%; display: block; }
 
       <p class="hero-sub">
         Aedin Insight embeds senior fractional CTO leadership into growing companies:
-        part time cost, full time judgment. Architecture, hiring, and roadmap
-        decisions handled by someone who's shipped before.
+        architecture judgment, technical due diligence, hiring discipline, and roadmap
+        clarity without the cost and commitment of a full-time CTO seat.
       </p>
 
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" href="https://calendly.com/aedificationis/meeting-with-michael-morales" target="_blank" rel="noopener">
+        <a class="btn btn-primary btn-lg" href="https://calendly.com/aedificationis/meeting-with-michael-morales" target="_blank" rel="noopener noreferrer">
           Book a call
-        </a>
-        <a class="btn btn-ghost" href="architect.html">
-          Explore Architect-as-a-Service <span class="arrow">→</span>
         </a>
       </div>
 
@@ -853,7 +865,7 @@ img { max-width: 100%; display: block; }
           <h3>Architecture &amp; scaling</h3>
           <p>Systems designed to survive 10x growth, not just carry today's
           traffic.</p>
-          <a href="architect.html" class="card-link mono">Learn about AaaS &rarr;</a>
+          <a href="architect.html" class="card-link mono" target="_blank" rel="noopener noreferrer">Need delivery? See AaaS &rarr;</a>
         </div>
         <div class="card service-card">
           <span class="service-tag mono">people</span>
@@ -942,21 +954,27 @@ img { max-width: 100%; display: block; }
         <p class="eyebrow mono">// about</p>
         <h2 class="section-title">Michael Morales</h2>
         <p>
-          Michael has spent over twenty years building technology for teams
-          ranging from AT&amp;T's original Wireless Division to Google, Toptal,
-          and Scale AI, where he currently evaluates and improves large
-          language models. In between, he's architected e-commerce platforms
-          that moved the ROI needle by 80%, led development teams through
-          full SDLC cycles, and shipped a mobile app schools across the
-          country still use to run dismissal.
+          Michael Morales, PhD, is the principal of Aedin Insight, LLC. He has
+          spent more than twenty years across systems engineering, software
+          architecture, and technical leadership, including AT&amp;T's original
+          Wireless Division, Google, Toptal, and Scale AI, where he currently
+          works as a prompt engineer evaluating and improving large language
+          models.
         </p>
         <p>
-          He holds a PhD in Computer Engineering from Boston University and
-          certifications spanning AWS, Azure, Google Cloud, Linux, and
-          security. Based in Albuquerque, he works with teams wherever they
-          are.
+          As Principal Systems Architect at Horizon Marketing Group, he led
+          development of the School Dismissal Manager mobile app for iOS and
+          Android, and drove an 80% increase in client ROI through custom
+          plugin development for e-commerce and lead capture. He holds a PhD
+          in Computer Engineering from Boston University and works with teams
+          from Albuquerque and remotely across the US.
         </p>
-        <a class="btn btn-primary" href="https://calendly.com/aedificationis/meeting-with-michael-morales" target="_blank" rel="noopener">Book a call with Michael</a>
+        <p class="proof-link">
+          <a href="https://aedininsight.info/" target="_blank" rel="noopener noreferrer">
+            Technical work, architecture notes, and selected codebases &rarr;
+          </a>
+        </p>
+        <a class="btn btn-primary" href="https://calendly.com/aedificationis/meeting-with-michael-morales" target="_blank" rel="noopener noreferrer">Book a call with Michael</a>
       </div>
       <div class="about-card" aria-hidden="true">
         <div class="about-card-header mono">status.log</div>
@@ -1019,7 +1037,7 @@ img { max-width: 100%; display: block; }
     <div class="section-inner final-cta-inner">
       <h2 class="cta-headline">Let's talk about what's actually broken.</h2>
       <p class="cta-sub">Thirty minutes. No deck required.</p>
-      <a class="btn btn-primary btn-lg" href="https://calendly.com/aedificationis/meeting-with-michael-morales" target="_blank" rel="noopener">
+      <a class="btn btn-primary btn-lg" href="https://calendly.com/aedificationis/meeting-with-michael-morales" target="_blank" rel="noopener noreferrer">
         Book a call
       </a>
     </div>
@@ -1034,8 +1052,10 @@ img { max-width: 100%; display: block; }
       <span class="logo-text">Aedin Insight, LLC</span>
     </div>
     <nav class="footer-nav mono">
-      <a href="index.html">Home</a>
+      <a href="/">Home</a>
       <a href="architect.html">Architect-as-a-Service (AaaS)</a>
+      <a href="https://aedininsight.info/" target="_blank" rel="noopener noreferrer">Proof of work</a>
+      <a href="https://github.com/axion-project" target="_blank" rel="noopener noreferrer">GitHub</a>
     </nav>
     <p class="footer-meta mono">Albuquerque, NM · Fractional CTO Services</p>
     <p class="footer-copy">© <span id="year"></span> Aedin Insight, LLC. All rights reserved.</p>
@@ -1068,4 +1088,3 @@ revealTargets.forEach((el) => observer.observe(el));
 </script>
 </body>
 </html>
-
