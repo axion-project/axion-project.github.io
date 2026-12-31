@@ -4,9 +4,9 @@
 ---
 
 ### ⚡ Operational Focus
-* **AI Architecture & Agentic Systems:** Architect of **ORAC** (AGI Agentic System) and **THORAC / Project THORAC** (Open-Source LLM & Generative Agents).
+* **AI Architecture & Agentic Systems:** Architect of **ORAC** (governed agentic system) and **THORAC / Project THORAC** (Open-Source LLM & Generative Agents).
 * **Enterprise Systems:** Bespoke WordPress architecture, high-performance web ecosystems, and HTMP protocol execution.
-* **Systems Warfare & Strategy:** Fractional CTO leadership, technical due diligence, DevSecOps, and cloud infrastructure optimization.
+* **Systems Architecture & Strategy:** Fractional CTO leadership, technical due diligence, DevSecOps, and cloud infrastructure optimization.
 
 ---
 
@@ -27,7 +27,7 @@
 ---
 
 ### 🌐 Core Initiatives & Platforms
-* **ORAC** — Autonomous agentic AI architecture operating under Codified Dignity and Strategic Optimization protocols.
+* **ORAC** — Governed agentic AI architecture operating under Codified Dignity and Strategic Optimization protocols.
 * **Project THORAC** — Open-source LLM framework engineered for local deployment and agentic orchestration.
 * **HTMP Protocol** — High-performance web interaction and execution layer.
 
